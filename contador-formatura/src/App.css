@@ -1,0 +1,42 @@
+.App {
+  text-align: center;
+  font-family: 'Arial', sans-serif;
+  padding: 20px;
+}
+
+.App-header h1,
+.App-header h2 {
+  font-size: 2rem;
+  color: #333;
+}
+
+.countdown-container {
+  margin-top: 30px;
+}
+
+.countdown p {
+  font-size: 1.5rem;
+  margin: 5px;
+}
+
+.countdown h2 {
+  font-size: 1.8rem;
+  color: green;
+}
+
+.image {
+  max-width: 100%;
+  height: auto;
+  margin-top: 20px;
+  border-radius: 8px;
+}
+
+@media (max-width: 768px) {
+  .App-header h1 {
+    font-size: 1.5rem;
+  }
+
+  .countdown p {
+    font-size: 1.2rem;
+  }
+}
